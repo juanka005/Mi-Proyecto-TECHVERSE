@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVerse - Tu Tienda de Tecnología</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+            <i class="fas fa-microchip"></i> TechVerse
+        </div>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Productos</a>
+            <a href="#">Ofertas</a>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>La Mejor Tecnología a un Clic</h2>
+        <p>Descubre los dispositivos más innovadores del mercado.</p>
+    </section>
+
+    <main id="productos-grid">
+        </main>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Tu Carrito</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items-container">
+            </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span>$<span id="cart-total">0.00</span></span>
+            </div>
+            <button onclick="showCheckout()" class="btn-checkout">Proceder al Pago <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <section id="checkout-section" class="hidden container">
+        <div class="checkout-card">
+            <h2><i class="fas fa-lock"></i> Pago Seguro</h2>
+            <form id="payment-form">
+                <div class="input-group">
+                    <label>Nombre en la tarjeta</label>
+                    <input type="text" placeholder="Juan Pérez" required>
+                </div>
+                <div class="input-group">
+                    <label>Número de Tarjeta</label>
+                    <input type="text" placeholder="0000 0000 0000 0000" maxlength="16" required>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label>Expiración</label>
+                        <input type="text" placeholder="MM/AA" maxlength="5" required>
+                    </div>
+                    <div class="input-group">
+                        <label>CVV</label>
+                        <input type="text" placeholder="123" maxlength="3" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-finalizar">Finalizar Compra</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="ticket-container" class="hidden container">
+        <div class="ticket-visual">
+            <div class="ticket">
+                <div class="ticket-header">
+                    <i class="fas fa-microchip fa-2x"></i>
+                    <h3>TECHVERSE SRL</h3>
+                    <p>Av. Tecnología #123, Santo Domingo</p>
+                    <p>RNC: 131-12345-6</p>
+                </div>
+                <hr class="dashed">
+                <p>Fecha: <span id="ticket-date"></span></p>
+                <p>NIF: <span id="ticket-invoice-num"></span></p>
+                <hr class="dashed">
+                <div class="ticket-titles">
+                    <span>Cant.</span><span>Descripción</span><span>Precio</span>
+                </div>
+                <div id="ticket-items"></div>
+                <hr class="dashed">
+                <div class="total-ticket-row">
+                    <span>TOTAL RD$:</span>
+                    <span id="ticket-total"></span>
+                </div>
+                <hr class="dashed">
+                <div class="ticket-footer">
+                    <p>*** GRACIAS POR SU COMPRA ***</p>
+                    <p>vibe real generada por IA</p>
+                </div>
+            </div>
+            <div class="ticket-actions no-print">
+                <button onclick="window.print()" class="btn-print"><i class="fas fa-print"></i> Imprimir</button>
+                <button onclick="location.reload()" class="btn-new"><i class="fas fa-plus"></i> Nueva Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
